@@ -16,8 +16,8 @@
 
 -  Working towards **OSCP**, with a focus on hands-on labs
 -  **Reverse engineering certified**, with a **CVE to my name**
--
-   ## Security Research & CVEs
+
+## Security Research & CVEs
 
 * **[CVE-2026-155017](https://cve.org) – [CVE-2026-155021](https://cve.org)** — Multiple vulnerabilities in Edrys (Authentication Bypass, Prototype Pollution, Insufficient Session Expiration, Information Disclosure, and Stored XSS).
 * **[CVE-2026-97062](https://cve.org)** — Stored XSS via SVG upload in Webkul Aureus ERP.
